@@ -2,7 +2,9 @@ Reducing or turning off light glow effects in Jak II Renegade game to dramatical
 It has four changes reducing the light glow effects from 32 to 16 to 8 to off.
 
 Tested on PAL version of the game on the latest nightly version of PCSX2 and ARMSX2 (as of 30th of December 2026) on these configurations:
+
 -Core i5 10400F, 24GB RAM, 6700XT, Dx12 mode
+
 -MacBook Air M1, 8GB
 
 
