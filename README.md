@@ -1,4 +1,4 @@
-Reducing or turning off light glow effects in Jak II Renegade game to dramatically increase performance on PCSX2.
+Reducing or turning off light glow and heat haze effects in Jak II Renegade game to dramatically increase performance on PCSX2.
 It has four changes reducing the light glow effects from 32 to 16 to 8 to off.
 
 Tested on PAL version of the game on the latest nightly version of PCSX2 and ARMSX2 (as of 30th of December 2026) on these configurations:
