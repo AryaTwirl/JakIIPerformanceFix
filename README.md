@@ -8,4 +8,6 @@ Tested on PAL version of the game on the latest nightly version of PCSX2 and ARM
 -MacBook Air M1, 8GB
 
 
+
+
 *Note: This is AI assisted using Claude, based on the findings of GT3 and GT4 lighting effect performance by nobz226
