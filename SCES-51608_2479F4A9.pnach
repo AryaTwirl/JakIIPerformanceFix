@@ -1,0 +1,54 @@
+gametitle=Jak II - Renegade (PAL) SCES-51608 2479F4A9
+
+[Night\No Light Glows]
+description=Removes glows from lamps and other particle lights (sprite-glow-draw returns early).
+// runs only when the function's type tag is present, so nothing is written before the code loads
+patch=1,EE,E002B3C4,extended,00712978
+patch=1,EE,2071297C,extended,03E00008
+patch=1,EE,20712980,extended,00000000
+
+[Night\No Vehicle Glows]
+description=Removes glows drawn from the vehicle light list (draw-all-sprites returns early).
+// runs only when the function's type tag is present, so nothing is written before the code loads
+patch=1,EE,E002B3C4,extended,00712700
+patch=1,EE,20712704,extended,03E00008
+patch=1,EE,20712708,extended,00000000
+
+[Night\Light Glows Max 8]
+description=Draws at most 8 lamp glows. Tick only one Light Glows entry.
+patch=1,EE,E004B3C4,extended,00712978
+patch=1,EE,20712A9C,extended,2A410008
+patch=1,EE,20712AA0,extended,00611824
+patch=1,EE,20712AA4,extended,1460FFC3
+patch=1,EE,20712AA8,extended,00000000
+
+[Night\Light Glows Max 16]
+description=Draws at most 16 lamp glows. Tick only one Light Glows entry.
+patch=1,EE,E004B3C4,extended,00712978
+patch=1,EE,20712A9C,extended,2A410010
+patch=1,EE,20712AA0,extended,00611824
+patch=1,EE,20712AA4,extended,1460FFC3
+patch=1,EE,20712AA8,extended,00000000
+
+[Night\Light Glows Max 32]
+description=Draws at most 32 lamp glows. Tick only one Light Glows entry.
+patch=1,EE,E004B3C4,extended,00712978
+patch=1,EE,20712A9C,extended,2A410020
+patch=1,EE,20712AA0,extended,00611824
+patch=1,EE,20712AA4,extended,1460FFC3
+patch=1,EE,20712AA8,extended,00000000
+
+[Night\Vehicle Glows Max 4]
+description=Keeps at most 4 vehicle-list glows. Tick only one Vehicle Glows entry.
+patch=1,EE,E001B3C4,extended,00712908
+patch=1,EE,20712910,extended,24060004
+
+[Night\Vehicle Glows Max 8]
+description=Keeps at most 8 vehicle-list glows. Tick only one Vehicle Glows entry.
+patch=1,EE,E001B3C4,extended,00712908
+patch=1,EE,20712910,extended,24060008
+
+[Night\Vehicle Glows Max 16]
+description=Keeps at most 16 vehicle-list glows. Tick only one Vehicle Glows entry.
+patch=1,EE,E001B3C4,extended,00712908
+patch=1,EE,20712910,extended,24060010
