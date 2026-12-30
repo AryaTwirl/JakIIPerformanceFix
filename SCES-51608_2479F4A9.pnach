@@ -52,3 +52,27 @@ patch=1,EE,20712910,extended,24060008
 description=Keeps at most 16 vehicle-list glows. Tick only one Vehicle Glows entry.
 patch=1,EE,E001B3C4,extended,00712908
 patch=1,EE,20712910,extended,24060010
+
+[Night\No Heat Haze]
+description=Removes the heat shimmer distortion (sprite-draw-distorters returns early).
+patch=1,EE,E002B3C4,extended,00711120
+patch=1,EE,20711124,extended,03E00008
+patch=1,EE,20711128,extended,00000000
+
+[Night\Heat Haze Medium]
+description=Limits how large each heat shimmer can be drawn. Tick only one Heat Haze entry.
+patch=1,EE,E002B3C4,extended,00711120
+patch=1,EE,207113CC,extended,3C034280
+patch=1,EE,207113E0,extended,3C034280
+
+[Night\Heat Haze Small]
+description=Limits how large each heat shimmer can be drawn. Tick only one Heat Haze entry.
+patch=1,EE,E002B3C4,extended,00711120
+patch=1,EE,207113CC,extended,3C034200
+patch=1,EE,207113E0,extended,3C034200
+
+[Night\Heat Haze Tiny]
+description=Limits how large each heat shimmer can be drawn. Tick only one Heat Haze entry.
+patch=1,EE,E002B3C4,extended,00711120
+patch=1,EE,207113CC,extended,3C034180
+patch=1,EE,207113E0,extended,3C034180
